@@ -3059,3 +3059,10 @@
 - Place: Seattle, WA, USA 
 - Bio: Student
 - GitHub: [Ti-v](https://github.com/ti-v/hacktoberfest.git)
+
+
+#### Name: Swati Badola
+
+- Place: Gujarat, India
+- Bio: Data Scientist
+- GitHub: [swatibadola](https://github.com/swatibadola)
